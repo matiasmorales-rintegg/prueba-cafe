@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "529293757181",
+    "project_id": "cafe-prueba",
+    "storage_bucket": "cafe-prueba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529293757181:android:452d8893d2e0ae4edecc94",
+        "android_client_info": {
+          "package_name": "com.example.cafe_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwKn62SwORjZ9JEdmKebyXs8b3QKKL0qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529293757181:android:b4351d79f6efe6aadecc94",
+        "android_client_info": {
+          "package_name": "com.example.cafe_prueba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwKn62SwORjZ9JEdmKebyXs8b3QKKL0qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
